@@ -1,0 +1,23 @@
+{
+  "name": "pdf-notes-manager",
+  "version": "1.0.0",
+  "description": "A web application for managing PDF notes with separate admin and student interfaces",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "express-fileupload": "^1.4.0",
+    "express-session": "^1.17.3",
+    "bcrypt": "^5.1.0",
+    "cors": "^2.8.5",
+    "html5-qrcode": "^2.3.8",
+    "pdf-lib": "^1.17.1",
+    "node-fetch": "^2.6.9"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
